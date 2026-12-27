@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 814 recorded so far.
+For a man: these are the forms a man says. 0 of 829 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1004,3 +1004,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `42ab816167` | jsem | sem | name of js-, jd-, jm- (letter) |  |
 | `86afe2846e` | Jsem doma. | sem DO-ma. | example for js-, jd-, jm-: I'm at home. |  |
 | `a26f396b6b` | pivovar | PI-vo-var | name of 1-2-3 (letter) |  |
+
+## Short texts
+
+| File name | Czech | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `ef7c2c8982` | otevřeno | O-teh-vrzheh-no | Signs in town: Open |  |
+| `bd64237580` | dnes zavřeno | dnes ZA-vrzheh-no | Signs in town: Closed today |  |
+| `2163c9f9bb` | záchod | ZAH-khot | Signs in town: Toilet |  |
+| `6085ec032f` | lékárna | LEH-kahr-na | Signs in town: Pharmacy |  |
+| `41dae2508f` | ahoj! promiň, jdu pozdě. | A-hoy! PRO-minʸ, du POZ-dyeh. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `2cdb541b28` | moc prší. | mots PR-shee. | A friend who's late: It's raining a lot. |  |
+| `5093318366` | jsem v autobuse. | sem v OW-to-bu-seh. | A friend who's late: I'm on the bus. |  |
+| `753268ed43` | za deset minut jsem v kavárně. | za DEH-set MI-nut sem f KA-vahr-nyeh. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `033a546332` | mám velký hlad! uvidíme se! | mahm VEL-kee hlat! U-vi-dyee-meh seh! | A friend who's late: I'm very hungry! See you soon! |  |
+| `e967866585` | jednoho dne šla Jana na trh. | YED-no-ho dneh shla YA-na na trkh. | The lost wallet: One day Jana went to the market. |  |
+| `dafbe9aa3d` | najednou řekla: "kde je moje peněženka?" | NA-yed-noh RZHEH-kla: "gdeh ye MO-yeh PEH-nyeh-zhen-ka?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `987a11c0d0` | měla velký strach. | MNYEH-la VEL-kee strakh. | The lost wallet: She was very worried. |  |
+| `cd02e73621` | jeden muž řekl: "je to vaše peněženka?" | YEH-den mush RZHEH-kl: "ye to VA-sheh PEH-nyeh-zhen-ka?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `a1285fb4a5` | "ano! děkuju!" řekla Jana. | "A-no! DYEH-ku-yu!" RZHEH-kla YA-na. | The lost wallet: “Yes! Thank you!” said Jana. |  |
+| `2c39e3c3e9` | nakonec byla šťastná. "díky Bohu!" | NA-ko-nets BI-la SHTYAS-nah. "DYEE-ki BO-hu!" | The lost wallet: In the end she was happy. “Thank God!” |  |

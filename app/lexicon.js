@@ -916,3 +916,26 @@ return {
   "žízeň": L("thirst", ["thirsty"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "promiň": { en: "sorry (to a friend)", match: ["sorry"] },
+  "autobuse": { en: "(on) the bus", match: ["the bus"] },
+  "kavárně": { en: "(in) a café", match: ["café"] },
+  "jdi": { en: "go!", match: ["go"] },
+  "potřebujeme": { en: "we need", match: ["we need"] },
+  "mléko": { en: "milk", match: ["milk"] },
+  "nekupuj": { en: "don't buy", match: ["don't buy"] },
+  "jídlo": { en: "food", match: ["food"] },
+  "zlatíčko": { en: "darling, dear", match: ["dear"] },
+  "říká": { en: "(he, she) says", match: ["says"] },
+  "pij": { en: "drink!", match: ["drink"] },
+  "spi": { en: "sleep!", match: ["sleep"] },
+  "nechoď": { en: "don't go", match: ["don't go"] },
+  "řekla": { en: "(she) said", match: ["said"] },
+  "peněženka": { en: "a wallet", match: ["wallet"] },
+  "měla": { en: "(she) had", match: [] },
+  "muž": { en: "a man", match: ["a man"] },
+  "řekl": { en: "(he) said", match: ["said"] },
+  "vaše": { en: "your (politely)", match: ["your"] },
+});

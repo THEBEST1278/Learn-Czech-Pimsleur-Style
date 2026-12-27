@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 814 recorded so far.
+For a woman: these are the forms a woman says. 0 of 846 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1004,3 +1004,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `42ab816167` | jsem | sem | name of js-, jd-, jm- (letter) |  |
 | `86afe2846e` | Jsem doma. | sem DO-ma. | example for js-, jd-, jm-: I'm at home. |  |
 | `a26f396b6b` | pivovar | PI-vo-var | name of 1-2-3 (letter) |  |
+
+## Short texts
+
+| File name | Czech | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `ef7c2c8982` | otevřeno | O-teh-vrzheh-no | Signs in town: Open |  |
+| `bd64237580` | dnes zavřeno | dnes ZA-vrzheh-no | Signs in town: Closed today |  |
+| `2163c9f9bb` | záchod | ZAH-khot | Signs in town: Toilet |  |
+| `6085ec032f` | lékárna | LEH-kahr-na | Signs in town: Pharmacy |  |
+| `969d2f4a0a` | dobrý den! jmenuju se Lucie. | DO-bree den! ME-nu-yu seh LU-tsi-yeh. | Lucie introduces herself: Hello! My name is Lucie. |  |
+| `366aa28a62` | bydlím v Praze. | BI-dleem f PRA-zeh. | Lucie introduces herself: I live in Prague. |  |
+| `04e9737757` | je mi třicet a jsem učitelka. | ye mi TRSHI-tset a sem U-chi-tel-ka. | Lucie introduces herself: I'm thirty, and I'm a teacher. |  |
+| `0d6a2e7185` | jsem vdaná a mám dvě děti. | sem VDA-nah a mahm dvyeh DYEH-tyi. | Lucie introduces herself: I'm married and I have two children. |  |
+| `df90cd9e16` | mám ráda hudbu. | mahm RAH-da HUD-bu. | Lucie introduces herself: I like music. |  |
+| `f00579158f` | prosím tě, jdi na trh. | PRO-seem tyeh, ydyi na trkh. | A shopping list: Please go to the market. |  |
+| `a3f80041e0` | potřebujeme chleba, mléko a vejce. | PO-trsheh-bu-yeh-meh KHLEH-ba, MLEH-ko a VAY-tseh. | A shopping list: We need bread, milk and eggs. |  |
+| `0ee8304da6` | a kilo rajčat. | a KI-lo RIGH-chat. | A shopping list: And a kilo of tomatoes. |  |
+| `79f11129a5` | nekupuj ryby: jsou moc drahé. | NEH-ku-puy RI-bi: soh mots DRA-heh. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `bae3d563bb` | děkuju! uvidíme se večer. | DYEH-ku-yu! U-vi-dyee-meh seh VEH-cher. | A shopping list: Thank you! See you this evening. |  |
+| `9ad42aa2ce` | ahoj! teď jsem v Brně. | A-hoy! tetʸ sem v BR-nyeh. | A message from Brno: Hi! I'm in Brno now. |  |
+| `0c781f564a` | jsem tady poprvé a je to tu krásné. | sem TA-di PO-pr-veh a ye to tu KRAHS-neh. | A message from Brno: This is my first time here, and it's very beautiful. |  |
+| `3353e747f4` | včera jsem šla do muzea. | FCHEH-ra sem shla do MU-zeh-a. | A message from Brno: Yesterday I went to the museum. |  |
+| `f56cef4f05` | jídlo je výborné a je levné. | YEE-dlo ye VEE-bor-neh a ye LEV-neh. | A message from Brno: The food is very good, and it's cheap. |  |
+| `9f55b76424` | zítra bude pršet, proto zůstanu v hotelu. | ZEE-tra BU-deh PR-shet, PRO-to ZOOS-ta-nu v HO-teh-lu. | A message from Brno: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `c8a0435659` | chybíš mi! | KHI-beesh mi! | A message from Brno: I miss you! |  |
+| `69fc9fa681` | ahoj, zlatíčko! jak se dnes máš? | A-hoy, ZLA-tyeech-ko! yak seh dnes mahsh? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `5112868c5a` | máma říká, že máš horečku. | MAH-ma RZHEE-kah, zheh mahsh HO-rech-ku. | A message from Grandma: Your mum says you have a fever. |  |
+| `27f87c091b` | pij čaj a hodně spi. | piy chigh a HOD-nyeh spi. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `6fd72b7856` | zítra nechoď do práce. | ZEE-tra NEH-khotʸ do PRAH-tseh. | A message from Grandma: Don't go to work tomorrow. |  |
+| `647d5c417f` | modlím se za tebe. | MO-dleem seh za TEH-beh. | A message from Grandma: I'm praying for you. |  |
+| `859b0ea67b` | brzy se uzdrav! Bůh ti žehnej! | BR-zi seh UZ-draf! bookh tyi ZHEH-nay! | A message from Grandma: Get well soon. God bless you! |  |
+| `e967866585` | jednoho dne šla Jana na trh. | YED-no-ho dneh shla YA-na na trkh. | The lost wallet: One day Jana went to the market. |  |
+| `dafbe9aa3d` | najednou řekla: "kde je moje peněženka?" | NA-yed-noh RZHEH-kla: "gdeh ye MO-yeh PEH-nyeh-zhen-ka?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `987a11c0d0` | měla velký strach. | MNYEH-la VEL-kee strakh. | The lost wallet: She was very worried. |  |
+| `cd02e73621` | jeden muž řekl: "je to vaše peněženka?" | YEH-den mush RZHEH-kl: "ye to VA-sheh PEH-nyeh-zhen-ka?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `a1285fb4a5` | "ano! děkuju!" řekla Jana. | "A-no! DYEH-ku-yu!" RZHEH-kla YA-na. | The lost wallet: “Yes! Thank you!” said Jana. |  |
+| `2c39e3c3e9` | nakonec byla šťastná. "díky Bohu!" | NA-ko-nets BI-la SHTYAS-nah. "DYEE-ki BO-hu!" | The lost wallet: In the end she was happy. “Thank God!” |  |
